@@ -135,6 +135,8 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
   .copy .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.item__list li.gift{color:#1F8A4C;font-weight:500;padding-left:0;margin-top:4px}
+.item__list li.gift::before{display:none}
 </style>
 </head>
 <body>
@@ -194,17 +196,6 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
       </div>
       <div class="item">
         <div class="item__txt">
-          <p class="item__name">Типи монтажу замість профілів</p>
-          <ul class="item__list">
-            <li>Блок «Як стеля зустрічає стіну» – вибір за виглядом, а не за назвою профілю</li>
-            <li>Нові картки з фото, текстами й цінами «від»</li>
-            <li>Калькулятор і адмін-панель під ті самі типи</li>
-          </ul>
-        </div>
-        <p class="item__sum">50&nbsp;$</p>
-      </div>
-      <div class="item">
-        <div class="item__txt">
           <p class="item__name">Кабінет дилера</p>
           <ul class="item__list">
             <li>Вхід за телефоном і паролем, захищений прайс</li>
@@ -213,16 +204,17 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
             <li>«Мій список» із сумою та відправкою в Telegram і WhatsApp</li>
             <li>Керування дилерами й прайсом через адмін-панель</li>
             <li>Оновлення сторінки «Дилерам»</li>
+            <li class="gift">+ у подарунок: блок «Профілі» переробимо на «Типи монтажу» – вибір за виглядом, а не за назвою профілю</li>
           </ul>
         </div>
         <p class="item__sum">300&nbsp;$</p>
       </div>
       <div class="amount">
         <p class="amount__label">До оплати</p>
-        <p class="amount__val">400&nbsp;$</p>
-        <p class="amount__calc">50 $ + 50 $ + 300 $</p>
+        <p class="amount__val">350&nbsp;$</p>
+        <p class="amount__calc">50 $ + 300 $</p>
         <div class="fx">
-          <span class="fx__item">≈ 18&nbsp;044 грн</span>
+          <span class="fx__item">≈ 15&nbsp;789 грн</span>
           <span class="paid" style="height:32px"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Сайт 750&nbsp;$ оплачено повністю</span>
         </div>
       </div>
@@ -262,9 +254,9 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
       <div class="row">
         <div class="row__txt">
           <p class="row__label">Сума в гривнях</p>
-          <p class="row__val">18&nbsp;044 грн</p>
+          <p class="row__val">15&nbsp;789 грн</p>
         </div>
-        <button class="copy" type="button" data-copy="18044" aria-label="Скопіювати суму в гривнях"></button>
+        <button class="copy" type="button" data-copy="15789" aria-label="Скопіювати суму в гривнях"></button>
       </div>
     </div>
   </section>
@@ -291,9 +283,9 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
       <div class="row">
         <div class="row__txt">
           <p class="row__label">Сума в доларах</p>
-          <p class="row__val">400 $</p>
+          <p class="row__val">350 $</p>
         </div>
-        <button class="copy" type="button" data-copy="400" aria-label="Скопіювати суму в доларах"></button>
+        <button class="copy" type="button" data-copy="350" aria-label="Скопіювати суму в доларах"></button>
       </div>
     </div>
   </section>
