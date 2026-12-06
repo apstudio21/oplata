@@ -90,9 +90,6 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
 .row__txt{flex:1;min-width:0}
 .row__label{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
 .bank{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;font-size:11px;font-weight:600;color:#fff;flex:none}
-.bank--mono{background:#17171A}
-.bank--privat{background:#5BAA2E}
-.bank--paypal{background:#003087}
 .row__val{font-weight:500;font-size:min(1.08rem,3.8vw);white-space:nowrap;letter-spacing:.01em;font-variant-numeric:tabular-nums;margin-top:2px;overflow-wrap:anywhere}
 .row__val--name{letter-spacing:-.01em;white-space:normal}
 
@@ -227,31 +224,59 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
     </div>
   </section>
 
-  <!-- UA cards -->
-  <section class="sec" aria-labelledby="t-ua">
-    <h2 class="sec__title" id="t-ua">Українські картки</h2>
-    <p class="sec__sub">Оплата в гривнях</p>
+  <!-- Реквізити ФОП -->
+  <section class="sec" aria-labelledby="t-iban">
+    <h2 class="sec__title" id="t-iban">Реквізити для оплати</h2>
+    <p class="sec__sub">Переказ у гривнях на рахунок ФОП – з рахунку компанії або з картки через «Платіж за реквізитами»</p>
     <div class="panel">
       <div class="row">
         <div class="row__txt">
-          <p class="row__label"><span class="bank bank--privat" aria-hidden="true">П</span>ПриватБанк</p>
-          <p class="row__val">5457 0825 0476 9733</p>
-        </div>
-        <button class="copy" type="button" data-copy="5457082504769733" aria-label="Скопіювати номер картки ПриватБанк"></button>
-      </div>
-      <div class="row">
-        <div class="row__txt">
-          <p class="row__label"><span class="bank bank--mono" aria-hidden="true">m</span>Монобанк</p>
-          <p class="row__val">4441 1111 5946 5057</p>
-        </div>
-        <button class="copy" type="button" data-copy="4441111159465057" aria-label="Скопіювати номер картки Монобанк"></button>
-      </div>
-      <div class="row">
-        <div class="row__txt">
           <p class="row__label">Отримувач</p>
-          <p class="row__val row__val--name">Олександр Порохня</p>
+          <p class="row__val row__val--name">ФОП Порохня Олександр Сергійович</p>
         </div>
-        <button class="copy" type="button" data-copy="Олександр Порохня" aria-label="Скопіювати імʼя отримувача"></button>
+        <button class="copy" type="button" data-copy="ФОП Порохня Олександр Сергійович" aria-label="Скопіювати отримувача"></button>
+      </div>
+      <div class="row">
+        <div class="row__txt">
+          <p class="row__label">IBAN</p>
+          <p class="row__val row__val--name">UA34&nbsp;3220&nbsp;0100 0002&nbsp;6009 3801&nbsp;2694&nbsp;5</p>
+        </div>
+        <button class="copy" type="button" data-copy="UA343220010000026009380126945" aria-label="Скопіювати IBAN"></button>
+      </div>
+      <div class="row">
+        <div class="row__txt">
+          <p class="row__label">ІПН / ЄДРПОУ</p>
+          <p class="row__val">3793803014</p>
+        </div>
+        <button class="copy" type="button" data-copy="3793803014" aria-label="Скопіювати ІПН"></button>
+      </div>
+      <div class="row">
+        <div class="row__txt">
+          <p class="row__label">Банк</p>
+          <p class="row__val row__val--name">АТ «УНІВЕРСАЛ БАНК»</p>
+        </div>
+        <button class="copy" type="button" data-copy="АТ «УНІВЕРСАЛ БАНК»" aria-label="Скопіювати назву банку"></button>
+      </div>
+      <div class="row">
+        <div class="row__txt">
+          <p class="row__label">МФО</p>
+          <p class="row__val">322001</p>
+        </div>
+        <button class="copy" type="button" data-copy="322001" aria-label="Скопіювати МФО"></button>
+      </div>
+      <div class="row">
+        <div class="row__txt">
+          <p class="row__label">ЄДРПОУ банку</p>
+          <p class="row__val">21133352</p>
+        </div>
+        <button class="copy" type="button" data-copy="21133352" aria-label="Скопіювати ЄДРПОУ банку"></button>
+      </div>
+      <div class="row">
+        <div class="row__txt">
+          <p class="row__label">Призначення платежу</p>
+          <p class="row__val row__val--name">Оплата за послуги з розробки та доопрацювання вебсайту, без ПДВ</p>
+        </div>
+        <button class="copy" type="button" data-copy="Оплата за послуги з розробки та доопрацювання вебсайту, без ПДВ" aria-label="Скопіювати призначення платежу"></button>
       </div>
       <div class="row">
         <div class="row__txt">
@@ -259,35 +284,6 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
           <p class="row__val">18&nbsp;044 грн</p>
         </div>
         <button class="copy" type="button" data-copy="18044" aria-label="Скопіювати суму в гривнях"></button>
-      </div>
-    </div>
-  </section>
-
-  <!-- PayPal -->
-  <section class="sec" aria-labelledby="t-paypal">
-    <h2 class="sec__title" id="t-paypal">PayPal</h2>
-    <p class="sec__sub">Оплата в доларах (USD)</p>
-    <div class="panel">
-      <div class="row">
-        <div class="row__txt">
-          <p class="row__label"><span class="bank bank--paypal" aria-hidden="true">P</span>Email PayPal</p>
-          <p class="row__val">alexandr.qdq@gmail.com</p>
-        </div>
-        <button class="copy" type="button" data-copy="alexandr.qdq@gmail.com" aria-label="Скопіювати email PayPal"></button>
-      </div>
-      <div class="row">
-        <div class="row__txt">
-          <p class="row__label">Отримувач</p>
-          <p class="row__val row__val--name">Oleksandr Porokhnia</p>
-        </div>
-        <button class="copy" type="button" data-copy="Oleksandr Porokhnia" aria-label="Скопіювати імʼя отримувача"></button>
-      </div>
-      <div class="row">
-        <div class="row__txt">
-          <p class="row__label">Сума в доларах</p>
-          <p class="row__val">400 $</p>
-        </div>
-        <button class="copy" type="button" data-copy="400" aria-label="Скопіювати суму в доларах"></button>
       </div>
     </div>
   </section>
