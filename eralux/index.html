@@ -137,6 +137,9 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .item__list li.gift{color:#1F8A4C;font-weight:500;padding-left:0;margin-top:4px}
 .item__list li.gift::before{display:none}
+.item--done{background:#F6F6F4}
+.item--done .item__txt,.item--done .item__sum{opacity:.45}
+.item--done .paid{opacity:.8}
 </style>
 </head>
 <body>
@@ -166,14 +169,14 @@ h1{font-weight:600;font-size:clamp(2rem,8vw,2.6rem);line-height:1.05;letter-spac
   <section class="sec" aria-labelledby="t-sum">
     <h2 class="sec__title" id="t-sum">Сума до оплати</h2>
     <div class="panel">
-      <div class="item">
+      <div class="item item--done">
         <div class="item__txt">
           <p class="item__name">Сайт для Eralux</p>
           <p class="item__desc">Варіант №3. Індивідуальна розробка з нуля</p>
         </div>
         <div class="item__side"><p class="item__sum">700&nbsp;$</p><span class="paid"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Оплачено</span></div>
       </div>
-      <div class="item">
+      <div class="item item--done">
         <div class="item__txt">
           <p class="item__name">Дві додаткові сторінки</p>
           <ul class="item__list">
